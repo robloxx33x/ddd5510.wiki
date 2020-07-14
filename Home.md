@@ -1,0 +1,1 @@
+ddd5510 is an American youtuber and robloxian. He was born may 5 2010 and 10 years old. they are a Florida resident they live there. He joined YouTube on December 5 2015 and joined roblox April 9 2016.
